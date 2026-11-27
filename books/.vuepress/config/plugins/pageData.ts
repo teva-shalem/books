@@ -23,4 +23,4 @@ const plugin: Plugin = () => ({
   },
 })
 
-export const extendPageDataPlugin = [plugin] as unknown as PluginTuple
+export const pageDataPlugin = [plugin] as unknown as PluginTuple

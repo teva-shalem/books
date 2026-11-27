@@ -4,6 +4,7 @@ const attrs = {
   siteDomain     : 'https://books.tevashalem.com',
   siteTitle      : 'טבע שלם - ספרים',
   siteDescription: 'הספרים של דוד ישראל כהן - גוף הידע - 1א2',
+  siteThemeColor : '#2B8C96',
 
   components: {
     componentsDir: path.resolve(__dirname, '../components'),
@@ -42,4 +43,4 @@ const attrs = {
   },
 }
 
-export const {siteTitle, siteDescription, siteDomain, components, pwa, ts, zoom} = attrs
+export const {siteTitle, siteDescription, siteDomain, siteThemeColor, components, pwa, ts, zoom} = attrs
