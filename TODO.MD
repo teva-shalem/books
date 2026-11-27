@@ -1,6 +1,3 @@
-* mishvaot: last updated > semantic
-* mishvaot: dfn
-* <Pic path="spacer.png" noZoom/> > hr
 * <div slot="header"> no div
 * katex font in css
 * non-blocking fonts https://artofstyleframe.com/tools/font-fallback-calculator/

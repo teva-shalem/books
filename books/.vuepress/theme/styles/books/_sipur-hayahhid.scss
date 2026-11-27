@@ -1,23 +1,7 @@
 header {
-  text-align: center;
-
   @media print {
     img {
       max-height: 69vh !important;
     }
   }
-}
-
-h2 {
-  @include h1;
-
-  break-before: page;
-}
-
-h3 {
-  @include h2;
-}
-
-h4 {
-  @include h3;
 }

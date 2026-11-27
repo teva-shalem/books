@@ -1,8 +1,14 @@
 import type {HeadTags} from '@vuepress/types'
+import {getBaseUrl} from './baseUrl'
 
 const THEME_COLOR = '#2B8C96'
 
+const baseUrl = `${getBaseUrl() ?? '/'}`
+
 export const head: HeadTags = [
+  ['style', {}, `:root {
+    --url-spacer: url('${baseUrl}images/spacer.png');
+  }`],
   ['link', {rel: 'manifest', href: '/manifest.json'}],
   ['meta', {name: 'theme-color', content: THEME_COLOR}],
 

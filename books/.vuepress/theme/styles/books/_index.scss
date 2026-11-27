@@ -28,3 +28,41 @@
 .rosetta-stone {
   @import "rosetta-stone";
 }
+
+.intro,
+.derech-hapeima,
+.sipur-hayahhid,
+.sod-haiibur,
+.rosetta-stone
+ {
+  header {
+    text-align: center;
+  }
+}
+
+.derech-hapeima,
+.sipur-hayahhid {
+  h2 {
+    @include h1;
+
+    break-before: page;
+  }
+
+  h3 {
+    @include h2;
+  }
+
+  h4 {
+    @include h3;
+  }
+}
+
+.mishvaot-hapeima,
+.slideshow {
+  hr {
+    border: 0;
+    margin: 0;
+    background: var(--url-spacer) center / contain no-repeat;
+    aspect-ratio: 157 / 30;
+  }
+}

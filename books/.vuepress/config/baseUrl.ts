@@ -4,4 +4,5 @@ const getGithubRepo = (): string | undefined => {
 
 export const getBaseUrl = (): `/${string}/` | undefined => {
   return getGithubRepo() === 'books-forever' ? '/books-forever/' : undefined
+  // return '/dist/'
 }
