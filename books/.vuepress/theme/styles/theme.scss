@@ -1,13 +1,15 @@
+@import "./variables";
+
 // overrides
 $table-sticky-header-height: 100vh;
-$navbar-background-color: #2B8C96;
+$navbar-background-color: var(--color-theme);
 .icon.outbound { display: none !important; }
 
 @mixin h1 {
   font-size: 1.5em;
   font-weight: 600;
   margin-block: .83em;
-  color: #231F20;
+  color: var(--color-title);
 }
 
 @mixin h2 {
@@ -21,7 +23,7 @@ $navbar-background-color: #2B8C96;
   font-size: 1.17em;
   font-weight: 600;
   margin-block: 1em;
-  color: #2771B3;
+  color: var(--color-subtitle);
 }
 
 @mixin h4 {
@@ -31,7 +33,6 @@ $navbar-background-color: #2B8C96;
   color: inherit;
 }
 
-@import "./variables";
 @import "./fonts";
 @import "./3rd-party";
 @import "./base";
