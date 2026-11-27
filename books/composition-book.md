@@ -6,13 +6,13 @@ language: english
 author: Abraham
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup lang="he">
     <h1>תרגום המשכיל לספר יצירה</h1>
     <p class="h2">מיוחס למלכיצדק</p>
     <p class="h4">הוריד מהרשת אור לנדאו</p>
   </hgroup>
-</div>
+</template>
 
 <TableOfContents :includeLevel="[2, 3]" />
 

@@ -7,7 +7,7 @@ subtitle: חיים דרך טבע
 series: [לימוד הנפש, 1]
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>דרך הפעימה</h1>
     <p class="h2">לימוד הנפש - ספר 1 מתוך 4</p>
@@ -15,7 +15,7 @@ series: [לימוד הנפש, 1]
     <p class="h3">דוד ישראל כהן - יוצר ומורה פעימה</p>
   </hgroup>
   <Pic path="derech-hapeima/cover.jpg" alt="כריכת הספר" center print-fill/>
-</div>
+</template>
 
 <Blockquote><p>'והרוח הייתה לאחד עם הטבע, וההכרה לאחד עם אלוהים'</p></Blockquote>
 

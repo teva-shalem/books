@@ -1,4 +1,3 @@
-* <div slot="header"> no div
 * katex font in css
 * non-blocking fonts https://artofstyleframe.com/tools/font-fallback-calculator/
 * offline google fonts

@@ -7,13 +7,13 @@ subtitle: מעשה המרכבה
 datePublished: 21/6/2020
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <Pic path="merkavah-logo.jpg" alt="סמל תורת החיים, ואדם"/>
   <hgroup>
     <h1>מעשה המרכבה</h1>
     <p class="h2">משוואות טבע שלם - נוסחאות הפעימה</p>
   </hgroup>
-</div>
+</template>
 
 התעדכן לאחרונה: <time>21/6/2020</time>
 

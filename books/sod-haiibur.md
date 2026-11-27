@@ -7,14 +7,14 @@ subtitle: ראשית הנביעה
 series: [לימוד הנפש, 3]
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>סוד העיבור</h1>
     <p class="h2">לימוד הנפש - ספר 3 מתוך 4</p>
     <p class="h2">ראשית הנביעה</p>
     <p class="h3">מאת: שער עולם כותב</p>
   </hgroup>
-</div>
+</template>
 
 <TableOfContents :includeLevel="[2]" />
 

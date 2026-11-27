@@ -8,7 +8,7 @@ subtitle: אוטוביוגרפיה פועמת
 series: [לימוד הנפש, 2]
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>אוטוביוגרפיה פועמת</h1>
     <p class="h2">לימוד הנפש - ספר 2 מתוך 4</p>
@@ -16,7 +16,7 @@ series: [לימוד הנפש, 2]
     <p class="h3">מאת: שער עולם כותב</p>
   </hgroup>
   <Pic path="sipur-hayahhid/cover.jpg" alt="כריכת הספר" center print-fill/>
-</div>
+</template>
 
 <TableOfContents :includeLevel="[2, 3]" />
 

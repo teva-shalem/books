@@ -6,7 +6,7 @@ author: שער עולם כותב
 subtitle: מנגנון הל"ב הפועם
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
 <hgroup>
     <h1>טבע שלם</h1>
     <p class="h2">מבוא לטבעדינמיקה</p>
@@ -14,7 +14,7 @@ subtitle: מנגנון הל"ב הפועם
     <p class="h2">מנגנון הל"ב הפועם</p>
     <p class="h3">דוד ישראל כהן – שער עולם כותב</p>
 </hgroup>
-</div>
+</template>
 
 <Blockquote>
 <p>דע כי טרם שנאצלו הנאצלים ונבראו הנבראים, היה אור עליון פשוט ממלא כל המציאות.</p>

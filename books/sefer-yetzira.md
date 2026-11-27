@@ -5,14 +5,14 @@ permalink: /sefer-yetzira
 author: אברהם
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>ספר יצירה</h1>
     <p class="h2">מיוחס לאברהם אבינו</p>
     <p class="h3">ערך פיטר היימן עריכה אקדמאית עפ״י הנוסח הקדום ביותר שנמצא</p>
     <p class="h4">העלה לרשת אור לנדאו</p>
   </hgroup>
-</div>
+</template>
 
 <TableOfContents :includeLevel="[2, 3]" />
 

@@ -7,13 +7,13 @@ subtitle: iבולוציה
 datePublished: 12/7/2020
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>iבולוציה על פי טבע שלם</h1>
     <p class="h3">מצגת מאת דוד ישראל כהן ואור לנדאו</p>
     <p class="h4"><time>12/07/2020</time> תל אביב</p>
   </hgroup>
-</div>
+</template>
 
 <TableOfContents :includeLevel="[2, 3]" />
 

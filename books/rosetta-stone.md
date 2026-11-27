@@ -6,13 +6,13 @@ author: דוד ישראל כהן ואור לנדאו
 subtitle: מפתח הקשר הסמנטי
 ---
 <Book>
-<div slot="header">
+<template v-slot:header>
   <hgroup>
     <h1>ספר האיכויות - Book of Qualities</h1>
     <p class="h2">מפתח הקשר הסמנטי - Semantic Connection Index</p>
     <p class="h2">מקרא המרכבה - Legend of Composition</p>
   </hgroup>
-</div>
+</template>
 
 שימוש ב<Go to="/sefer-yetzira/">ספר יצירה</Go> הוא יכולת לברוא. על הכוונה להיות טהורה. על האדם לנהוג כמלך. מקרא האיכויות מתנהג כמפתח להבנת החיים והטבע, להשתלבות במעשה המרכבה של ההיבנות מתיקון אישי לתיקון כללי.
 
