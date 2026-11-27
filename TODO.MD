@@ -1,6 +1,3 @@
-* katex font in css
-* non-blocking fonts https://artofstyleframe.com/tools/font-fallback-calculator/
-* offline google fonts
 * responsive cover images
 * medium-zoom alternative. <dialog>? https://github.com/francoischalifour/medium-zoom/issues/210
 * #[\da-f]{6}

@@ -1,14 +1,8 @@
 import type {HeadTags} from '@vuepress/types'
-import {getBaseUrl} from './baseUrl'
 
 const THEME_COLOR = '#2B8C96'
 
-const baseUrl = `${getBaseUrl() ?? '/'}`
-
 export const head: HeadTags = [
-  ['style', {}, `:root {
-    --url-spacer: url('${baseUrl}images/spacer.png');
-  }`],
   ['link', {rel: 'manifest', href: '/manifest.json'}],
   ['meta', {name: 'theme-color', content: THEME_COLOR}],
 
@@ -23,9 +17,4 @@ export const head: HeadTags = [
   ['link', {rel: 'icon', href: '/images/favicon.ico', sizes: '48x48'}],
   ['link', {rel: 'icon', href: '/images/pwa/icon-192x192.png', sizes: '192x192', type: 'image/png'}],
   ['link', {rel: 'icon', href: '/images/pwa/icon-512x512.png', sizes: '512x512', type: 'image/png'}],
-
-  ['link', {rel: 'preconnect', href: 'https://googleapis.com'}],
-  ['link', {rel: 'preconnect', href: 'https://gstatic.com', crossorigin: 'anonymous'}],
-  ['link', {rel : 'stylesheet',
-    href: 'https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap'}],
 ]
