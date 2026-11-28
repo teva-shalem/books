@@ -14,7 +14,7 @@ series: [לימוד הנפש, 1]
     <p class="h2">חיים דרך טבע</p>
     <p class="h3">דוד ישראל כהן - יוצר ומורה פעימה</p>
   </hgroup>
-  <Pic path="derech-hapeima/cover.jpg" alt="כריכת הספר" center print-fill/>
+  <Pic path="derech-hapeima/cover.jpg" :widths="{small: 768, original: 948}" alt="כריכת הספר" center print-fill/>
 </template>
 
 <Blockquote><p>'והרוח הייתה לאחד עם הטבע, וההכרה לאחד עם אלוהים'</p></Blockquote>

@@ -15,7 +15,7 @@ series: [לימוד הנפש, 2]
     <p class="h2">דוד ישראל כהן או ׳סיפור היחיד׳</p>
     <p class="h3">מאת: שער עולם כותב</p>
   </hgroup>
-  <Pic path="sipur-hayahhid/cover.jpg" alt="כריכת הספר" center print-fill/>
+  <Pic path="sipur-hayahhid/cover.jpg" :widths="{small: 768, original: 1340}" alt="כריכת הספר" center print-fill/>
 </template>
 
 <TableOfContents :includeLevel="[2, 3]" />
