@@ -28,6 +28,8 @@ module.exports = {
     'no-empty-source'                   : null,
     'selector-pseudo-class-no-unknown'  : [true,
       {ignorePseudoClasses: ['deep']}],
+    'scss/at-rule-no-unknown': [true,
+      {ignoreAtRules: ['starting-style']}],
 
     // formatting
     'indentation'                     : 2,

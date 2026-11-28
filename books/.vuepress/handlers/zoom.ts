@@ -1,108 +1,128 @@
 import type {Router} from 'vuepress'
-import {zoom} from '../config/attrs'
 
-const CONFIG = {
-  CLASSES: {
-    OVERLAY: '.medium-zoom-overlay',
-  },
-  KEYS: {
-    ESCAPE: 'Escape',
-  },
-  DATA_ATTRS: {
-    HISTORY_BOUND: 'zoomHistoryBound',
-  },
-  TIMEOUTS: {
-    OVERLAY_RENDER_MS: 50,
-    DOM_HYDRATION_MS : 300,
-  },
-} as const
+const TOUCH_SCROLL_THRESHOLD = 20
+const CLOSING_CLASS = 'image-zoom-closing'
 
-let isZoomed = false
-let ignoreNextPopState = false
-let currentSelector = ''
-let isGlobalListenersAttached = false
+const loadZoomImage = (image: HTMLImageElement, enlarged: HTMLImageElement, caption: HTMLElement): boolean => {
+  const {src, alt} = image
 
-/**
- * Handles browser navigation changes (Back/Forward buttons)
- */
-const handlePopState = (): void => {
-  if (!isZoomed) return
+  enlarged.alt = alt
+  caption.textContent = alt
+  caption.hidden = !alt
+  enlarged.src = src
 
-  isZoomed = false
-  ignoreNextPopState = true
-
-  // Native medium-zoom unzooms automatically when its overlay is clicked
-  const zoomOverlay = document.querySelector<HTMLElement>(CONFIG.CLASSES.OVERLAY)
-  zoomOverlay?.click()
+  return true
 }
 
-/**
- * Handles explicit manual escapes (ESC keys, scrolling actions, background overlays)
- */
-const handleManualClose = (): void => {
-  if (!isZoomed) return
-
-  isZoomed = false
-
-  if (!ignoreNextPopState) {
-    ignoreNextPopState = true
-    history.back()
+const bindImageActivation = (openImage: (image: HTMLImageElement)=> void): void => {
+  const getZoomImage = ({target}: Event): HTMLImageElement | undefined => {
+    return target instanceof HTMLImageElement ? target : undefined
   }
+
+  document.addEventListener('click', (event) => {
+    const image = getZoomImage(event)
+    if (image && !event.defaultPrevented)
+      openImage(image)
+  })
+
+  document.addEventListener('keydown', (event) => {
+    const image = getZoomImage(event)
+    if (image && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault()
+      openImage(image)
+    }
+  })
 }
 
-const bindGlobalListeners = (): void => {
-  if (isGlobalListenersAttached) return
+const bindDialogDismissal = (dialog: HTMLDialogElement, caption: HTMLElement, dismiss: ()=> void): void => {
+  let touchStartY: number | null = null
 
-  // 1. Monitor browser history transitions
-  window.addEventListener('popstate', handlePopState)
+  dialog.addEventListener('click', (event) => {
+    if (event.target !== caption) dismiss()
+  })
 
-  // 2. Catch native keyboard events
-  document.addEventListener('keydown', (event: KeyboardEvent) => {
-    if (event.key === CONFIG.KEYS.ESCAPE && isZoomed) {
-      handleManualClose()
+  dialog.addEventListener('wheel', (event) => {
+    if (event.deltaY && !event.ctrlKey) dismiss()
+  }, {passive: true})
+
+  dialog.addEventListener('touchstart', (event) => {
+    touchStartY = event.touches.length === 1 ? event.touches[0].clientY : null
+  }, {passive: true})
+
+  dialog.addEventListener('touchmove', (event) => {
+    if (touchStartY === null || event.touches.length !== 1) return
+    if (Math.abs(event.touches[0].clientY - touchStartY) >= TOUCH_SCROLL_THRESHOLD) dismiss()
+  }, {passive: true})
+
+  dialog.addEventListener('cancel', (event) => {
+    event.preventDefault()
+    dismiss()
+  })
+
+  dialog.addEventListener('close', () => {touchStartY = null})
+}
+
+export const handleZoom = (router: Router): void => {
+  const dialog = document.getElementById('image-zoom')
+  if (!(dialog instanceof HTMLDialogElement)) return
+
+  const enlarged = dialog.querySelector('img')
+  const caption = dialog.querySelector('figcaption')
+  if (!enlarged || !caption) return
+
+  let zoomEntry: string | null = null
+
+  const dismiss = (): void => {
+    if (!dialog.open || dialog.classList.contains(CLOSING_CLASS)) return
+    dialog.classList.add(CLOSING_CLASS)
+
+    const finish = (): void => {
+      if (dialog.classList.contains(CLOSING_CLASS) && dialog.open) dialog.close()
+    }
+
+    const animations = dialog.getAnimations()
+    if (animations.length === 0) {
+      finish()
+      return
+    }
+
+    const [fade] = animations
+    void fade.finished.then(finish, finish)
+  }
+
+  bindDialogDismissal(dialog, caption, dismiss)
+  bindImageActivation((image) => {
+    if (dialog.open || zoomEntry) return
+    if (!loadZoomImage(image, enlarged, caption)) return
+    dialog.classList.remove(CLOSING_CLASS)
+    dialog.showModal()
+
+    const {state} = window.history
+    window.history.pushState(state, '')
+    zoomEntry = window.location.href
+  })
+
+  dialog.addEventListener('close', () => {
+    if (!dialog.open && zoomEntry === window.location.href)
+      window.history.back()
+  })
+
+  const closeForNavigation = (): void => {
+    zoomEntry = null
+    if (dialog.open)
+      dialog.close()
+  }
+
+  window.addEventListener('popstate', () => {
+    if (zoomEntry === window.location.href) {
+      zoomEntry = null
+      dismiss()
+    } else {
+      closeForNavigation()
     }
   })
 
-  // 3. Track DOM trees to clear history if overlay unmounts via scroll/clicks
-  const observer = new MutationObserver(() => {
-    if (isZoomed && !document.querySelector(CONFIG.CLASSES.OVERLAY)) {
-      handleManualClose()
-    }
-  })
-  observer.observe(document.body, {childList: true, subtree: true})
-
-  isGlobalListenersAttached = true
-}
-
-const bindImageListeners = (selector: string): void => {
-  const images = document.querySelectorAll<HTMLImageElement>(selector)
-
-  images.forEach((img) => {
-    if (img.dataset[CONFIG.DATA_ATTRS.HISTORY_BOUND]) return
-    img.dataset[CONFIG.DATA_ATTRS.HISTORY_BOUND] = 'true'
-
-    img.addEventListener('click', () => {
-      // Buffer allows medium-zoom to inject overlay before updating history
-      setTimeout(() => {
-        if (document.querySelector(CONFIG.CLASSES.OVERLAY) && !isZoomed) {
-          isZoomed = true
-          ignoreNextPopState = false
-          history.pushState({mediumZoom: true}, '')
-        }
-      }, CONFIG.TIMEOUTS.OVERLAY_RENDER_MS)
-    })
-  })
-}
-
-/**
- * Initializes or updates the zoom-to-history binding for the current page context
- */
-export const handleZoom = (router: Router, selector: string = zoom.selector): void => {
   router.afterEach(() => {
-    currentSelector = selector
-    bindGlobalListeners()
-
-    // Buffer ensures VuePress finishes painting page layouts before scanning images
-    setTimeout(() => {bindImageListeners(currentSelector)}, CONFIG.TIMEOUTS.DOM_HYDRATION_MS)
+    if (zoomEntry !== window.location.href) closeForNavigation()
   })
 }

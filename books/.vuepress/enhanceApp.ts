@@ -8,7 +8,6 @@ import VueKatex from 'vue-katex'
 
 import {handleScroll} from './handlers/scroll'
 import {handleZoom} from './handlers/zoom'
-import {handleCaption} from './handlers/caption'
 
 const enhanceApp: EnhanceApp = ({
   Vue,
@@ -25,7 +24,6 @@ const enhanceApp: EnhanceApp = ({
 
   handleScroll(router)
   handleZoom(router)
-  handleCaption()
 }
 
 export default enhanceApp

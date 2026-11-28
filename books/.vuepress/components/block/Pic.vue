@@ -1,12 +1,11 @@
 <template>
   <img :class="[{
          center,
-         'disable-zoom'     : noZoom,
          'print-dont-center': printDontCenter,
          'print-fill'       : printFill,
        }]"
        :src="source"
-       v-bind="responsiveAttrs"
+       v-bind="{...responsiveAttrs, ...zoomAttrs}"
        :alt="alt" />
 </template>
 
@@ -42,10 +41,19 @@ export default {
       const {small, original} = this.widths
       const smallSource = this.source.replace(/(\.[^./]+)$/u, `-${small}$1`)
       return {
-        'srcset'       : `${smallSource} ${small}w, ${this.source} ${original}w`,
-        'sizes'        : '(min-width: 959px) 40vw, (min-width: 659px) 60vw, calc(100vw - 2em)',
-        'data-zoom-src': this.source,
+        srcset: `${smallSource} ${small}w, ${this.source} ${original}w`,
+        sizes : '(min-width: 959px) 40vw, (min-width: 659px) 60vw, calc(100vw - 2em)',
       }
+    },
+
+    zoomAttrs() {
+      return this.noZoom || 'data-disable-zoom' in this.$attrs
+        ? {'data-disable-zoom': ''}
+        : {
+          'tabindex'     : 0,
+          'role'         : 'button',
+          'aria-haspopup': 'dialog' as const,
+        }
     },
   },
 }
@@ -54,6 +62,12 @@ export default {
 <style lang="scss" scoped>
 img {
   max-width: 100%;
+  pointer-events: none;
+
+  &:not([data-disable-zoom]) {
+    cursor: zoom-in;
+    pointer-events: all;
+  }
 }
 
 .center {
