@@ -1,4 +1,4 @@
-import type {Configuration, WebpackPluginInstance} from 'webpack'
+import webpack, {type Configuration, type WebpackPluginInstance} from 'webpack'
 import type Config from 'webpack-chain'
 
 interface HtmlWebpackPluginInstance {
@@ -33,7 +33,12 @@ export const configureWebpack = (config: Configuration, isServer: boolean) => {
   }
 }
 
-export const chainWebpack = (config: Config) => {
+export const chainWebpack = (config: Config, isServer: boolean) => {
+  if (!isServer && process.env.NODE_ENV === 'production') {
+    config.plugin('limit-client-chunks')
+      .use(webpack.optimize.LimitChunkCountPlugin, [{maxChunks: 1}])
+  }
+
   config.module
     .rule('vue')
     .use('vue-loader')
