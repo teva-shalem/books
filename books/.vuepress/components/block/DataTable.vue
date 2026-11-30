@@ -152,17 +152,10 @@ figure {
     flex-direction: column;
   }
 
-  > img {
-    @media (width <= 768px), print {
-      margin-inline: 1em 0;
-    }
-
+  .pic :deep(img) {
     @media (width <= 768px) {
       max-width: 50% !important;
-    }
-
-    @media print {
-      max-width: 75% !important;
+      margin-inline: 1em 0;
     }
   }
 }
@@ -232,5 +225,40 @@ figure {
 
 @media print {
   @include table-cards;
+
+  :deep(.b-table .table .has-text-centered:has(.field-type-latex-image)) {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    column-gap: 0.75em;
+
+    &::before {
+      margin-inline-end: auto !important;
+    }
+  }
+
+  .field-type-latex-image {
+    display: contents;
+
+    > .pic[data-print-caption] {
+      display: contents;
+
+      &::after {
+        flex: 0 0 100%;
+        margin-block-start: 0.4em;
+        min-width: 0;
+        text-align: left;
+      }
+    }
+
+    :deep(.pic-image) {
+      width: 20mm;
+      height: 15mm;
+      max-width: 20mm !important;
+      margin-inline: 0;
+      object-fit: contain;
+      object-position: left center;
+    }
+  }
 }
 </style>

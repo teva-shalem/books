@@ -1,12 +1,14 @@
 <template>
-  <img :class="[{
-         center,
-         'print-dont-center': printDontCenter,
-         'print-fill'       : printFill,
-       }]"
-       :src="source"
-       v-bind="{...responsiveAttrs, ...zoomAttrs}"
-       :alt="alt" />
+  <span class="pic" :data-print-caption="alt.trim() || null">
+    <img class="pic-image" :class="[{
+           center,
+           'print-dont-center': printDontCenter,
+           'print-fill'       : printFill,
+         }]"
+         :src="source"
+         v-bind="{...$attrs, ...responsiveAttrs, ...zoomAttrs}"
+         :alt="alt" />
+  </span>
 </template>
 
 <script lang="ts">
@@ -18,7 +20,8 @@ interface ImageWidths {
 }
 
 export default {
-  name: 'Pic',
+  name        : 'Pic',
+  inheritAttrs: false,
 
   props: {
     path           : {type: String, default: ''},
@@ -60,6 +63,10 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+.pic {
+  display: contents;
+}
+
 img {
   max-width: 100%;
   pointer-events: none;
@@ -76,6 +83,33 @@ img {
 }
 
 @media print {
+  .pic[data-print-caption] {
+    display: flow-root;
+    break-inside: avoid;
+
+    > .pic-image {
+      break-after: avoid;
+    }
+
+    &::after {
+      display: block;
+      break-before: avoid;
+      break-inside: avoid;
+      margin-block-start: 0.25em;
+      font-size: 10pt;
+      line-height: 1.35;
+      text-align: center;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      content: attr(data-print-caption);
+    }
+  }
+
+  .pic[data-print-caption]:has(> .print-dont-center) {
+    width: fit-content;
+    max-width: 100%;
+  }
+
   img {
     max-height: 55vh;
     display: block;
@@ -87,7 +121,7 @@ img {
   }
 
   .print-fill {
-    max-height: 90vh;
+    max-height: 87.2vh;
   }
 }
 </style>

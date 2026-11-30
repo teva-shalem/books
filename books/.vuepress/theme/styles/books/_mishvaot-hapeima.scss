@@ -10,6 +10,14 @@ header {
 }
 
 @media print {
+  header .pic {
+    float: inline-end;
+
+    img {
+      float: none;
+    }
+  }
+
   h2 {
     font-size: 1.48rem;
   }

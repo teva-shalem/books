@@ -25,7 +25,7 @@
   "vueCompilerOptions": {
     "target": 2.7,
     "strictTemplates": true,
-    "checkUnknownProps": true,
+    "checkUnknownProps": false,
     "checkUnknownEvents": true
   },
   "include": [

@@ -1,7 +1,3 @@
-.page-break {
-  break-after: page;
-}
-
 @media print {
   @page {
     size: a5 portrait;
@@ -10,8 +6,13 @@
 
   .navbar,
   .go-to-top,
-  .header-anchor {
+  .header-anchor,
+  .page-break {
     display: none !important;
+  }
+
+  .page-break + * {
+    break-before: page;
   }
 
   body {
