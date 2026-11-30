@@ -6,7 +6,7 @@
       </div>
     </b-field>
 
-    <div :id="href">
+    <div :id="id">
       <b-table :data="data" bordered striped hoverable focusable sticky-header>
         <b-table-column v-for="(column, index) in columns" :key="index"
                         :label="`${column.title}:`"
@@ -57,7 +57,7 @@ export default {
   name: 'DataTable',
 
   props: {
-    href   : {type: String, required: false, default: null},
+    id     : {type: String, required: false, default: null},
     data   : {type: Array as PropType<TableRow[]>, required: true},
     columns: {type: Array as PropType<TableColumn[]>, required: true},
   },

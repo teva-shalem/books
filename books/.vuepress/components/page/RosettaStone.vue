@@ -1,5 +1,5 @@
 <template>
-  <DataTable :href="href" :data="qualities" :columns="columns" />
+  <DataTable :id="href" :data="qualities" :columns="columns" />
 </template>
 
 <script lang="ts">
