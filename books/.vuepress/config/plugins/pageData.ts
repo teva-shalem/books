@@ -1,6 +1,6 @@
 import type {PluginTuple} from '@vuepress/types'
 import type {Page, Plugin} from 'vuepress-types'
-import {siteDomain} from '../attrs'
+import {siteUrl} from '../attrs'
 
 const addClass = ($page: Page): void => {
   if ($page.frontmatter.pageClass)
@@ -14,10 +14,10 @@ const addClass = ($page: Page): void => {
 }
 
 const plugin: Plugin = () => ({
-  name          : 'extend-page-data-plugin',
+  name          : 'page-data-plugin',
   extendPageData: ($page: Page) => {
     const fm = $page.frontmatter
-    fm.canonicalUrl = `${siteDomain}${fm.permalink}`
+    fm.canonicalUrl = `${siteUrl}${fm.permalink}`
 
     addClass($page)
   },

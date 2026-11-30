@@ -2,11 +2,11 @@ import type {Page, PageFrontmatter, Plugin} from 'vuepress-types'
 import type {PluginTuple} from '@vuepress/types'
 
 import {type Frontmatter, buildFrontmatter, getLang, getLocale} from '../frontmatter'
-import {siteTitle, siteDomain} from '../attrs'
+import {siteTitle, siteUrl} from '../attrs'
 import path from 'path'
 
-const getPageUrl = (pagePath: string) => `${siteDomain}${pagePath}`
-const getImageUrl = (coverPath: string) => `${siteDomain}/images/${coverPath}`
+const getPageUrl = (pagePath: string) => `${siteUrl}${pagePath}`
+const getImageUrl = (coverFile: string) => `${siteUrl}/images/${coverFile}`
 
 const buildMeta = (fm: Frontmatter): PageFrontmatter['meta'] => {
   const existingMeta = fm.meta ?? []

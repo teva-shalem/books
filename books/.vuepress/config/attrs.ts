@@ -1,7 +1,7 @@
 import path from 'path'
 
 const attrs = {
-  siteDomain     : 'https://books.tevashalem.com',
+  siteUrl        : 'https://books.tevashalem.com',
   siteTitle      : 'טבע שלם - ספרים',
   siteDescription: 'הספרים של דוד ישראל כהן - גוף הידע - 1א2',
   siteThemeColor : '#2B8C96',
@@ -35,4 +35,4 @@ const attrs = {
   },
 }
 
-export const {siteTitle, siteDescription, siteDomain, siteThemeColor, components, pwa, ts} = attrs
+export const {siteTitle, siteDescription, siteUrl, siteThemeColor, components, pwa, ts} = attrs
