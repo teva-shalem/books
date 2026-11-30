@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="316" viewBox="0 0 640 316" role="img" aria-labelledby="title desc">
+  <title id="title">מה עובר בין שתי יחידות</title>
+  <desc id="desc">בכל זוג הנותן מימין והמקבל משמאל. אבן עוברת מגדה לגדה, במעבר חום הגוף החם מתקרר והקר מתחמם, וקשירת חבל שנלמדה נשארת בידיעתם של השניים.</desc>
+  <rect width="640" height="316" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <text x="470" y="29" font-size="23" font-weight="bold">לפני המעבר</text>
+    <text x="200" y="29" font-size="23" font-weight="bold">אחריו</text>
+    <text x="501" y="54" font-size="17" fill="#61756D">נותן</text>
+    <text x="231" y="54" font-size="17" fill="#61756D">נותן</text>
+    <text x="439" y="54" font-size="17" fill="#61756D">מקבל</text>
+    <text x="169" y="54" font-size="17" fill="#61756D">מקבל</text>
+    <path d="M33 64 H608" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M480 118 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M418 118 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M210 118 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M148 118 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M364 94 h-67 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="583" y="101" font-size="21" font-weight="bold">חומר</text>
+    <path d="M491 100 q-2 -5 4 -10 l9 -2 6 7 -2 6 h-13Z" fill="#B9C7BC" stroke="#61756D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M159 100 q-2 -5 4 -10 l9 -2 6 7 -2 6 h-13Z" fill="#B9C7BC" stroke="#61756D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M33 149 H608" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M480 203 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M418 203 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M210 203 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M148 203 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M364 179 h-67 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="583" y="186" font-size="21" font-weight="bold">חום</text>
+    <rect x="497" y="165" width="8" height="26" rx="4" fill="#FFFFFF" stroke="#61756D"/>
+    <rect x="499" y="167" width="4" height="22" rx="1" fill="#995920" stroke="none"/>
+    <circle cx="501" cy="191" r="5" fill="#995920" stroke="#61756D" stroke-width="1"/>
+    <rect x="435" y="165" width="8" height="26" rx="4" fill="#FFFFFF" stroke="#61756D"/>
+    <rect x="437" y="184" width="4" height="5" rx="1" fill="#995920" stroke="none"/>
+    <circle cx="439" cy="191" r="5" fill="#995920" stroke="#61756D" stroke-width="1"/>
+    <rect x="227" y="165" width="8" height="26" rx="4" fill="#FFFFFF" stroke="#61756D"/>
+    <rect x="229" y="173" width="4" height="16" rx="1" fill="#995920" stroke="none"/>
+    <circle cx="231" cy="191" r="5" fill="#995920" stroke="#61756D" stroke-width="1"/>
+    <rect x="165" y="165" width="8" height="26" rx="4" fill="#FFFFFF" stroke="#61756D"/>
+    <rect x="167" y="179" width="4" height="10" rx="1" fill="#995920" stroke="none"/>
+    <circle cx="169" cy="191" r="5" fill="#995920" stroke="#61756D" stroke-width="1"/>
+    <path d="M33 234 H608" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M480 288 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M418 288 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M210 288 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M148 288 h42" fill="none" stroke="#CAD8D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M364 264 h-67 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="583" y="271" font-size="21" font-weight="bold">ידיעה</text>
+    <path d="M486 270 c1 -13 12 -16 21 -7 c7 8 0 14 -5 9 l-13 -14 m8 11 l8 -12" fill="none" stroke="#245E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M216 270 c1 -13 12 -16 21 -7 c7 8 0 14 -5 9 l-13 -14 m8 11 l8 -12" fill="none" stroke="#245E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M154 270 c1 -13 12 -16 21 -7 c7 8 0 14 -5 9 l-13 -14 m8 11 l8 -12" fill="none" stroke="#245E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

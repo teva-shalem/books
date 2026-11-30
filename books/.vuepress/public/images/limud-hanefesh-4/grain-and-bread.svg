@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">מן החיטה אל חלוקת הלחם</title>
+  <desc id="desc">מימין לשמאל, החיטה מבשילה באדמה, הברכה מזכירה את הגשם ואת הידיים שהכינו את הלחם, ובבציעתו הוא מתחלק בין הסועדים.</desc>
+  <rect width="640" height="220" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <g transform="translate(523 115)">
+<path d="M-43 31 Q-18 24 0 29 T48 27" fill="none" stroke="#61756D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24 26 Q-20 8 -28 -7 M-22 13 Q-40 11 -46 -2 Q-30 0 -22 13" fill="#EDF4EF" stroke="#245E55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 28 Q8 1 0 -51 M3 2 Q22 -14 31 -30" fill="none" stroke="#245E55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(0 -18)">
+<path d="M3 2 Q-10 1 -13 -13 Q1 -10 3 2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 -2 Q4 -15 16 -21 Q17 -6 4 -2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-1.3 -31)">
+<path d="M3 2 Q-10 1 -13 -13 Q1 -10 3 2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 -2 Q4 -15 16 -21 Q17 -6 4 -2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-2.6 -44)">
+<path d="M3 2 Q-10 1 -13 -13 Q1 -10 3 2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 -2 Q4 -15 16 -21 Q17 -6 4 -2" fill="#EBD8AD" stroke="#995920" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-1 -49 Q-5 -59 -3 -67 Q3 -60 0 -51" fill="none" stroke="#995920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-47 37 h16 m18 1 h21 m12 -2 h10" fill="none" stroke="#CAD8D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <g transform="translate(319 122)">
+<path d="M-49 11 C-52 -7 -37 -23 -16 -29 C2 -36 37 -34 48 -9 Q55 5 47 14 Q9 25 -43 19 Z" fill="#F4E5C9" stroke="#995920" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22 -24 Q-8 -21 -4 -12 M-5 -29 Q11 -26 15 -16 M14 -27 Q27 -24 30 -17" fill="none" stroke="#995920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 10 Q-10 16 32 9" fill="none" stroke="#995920" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <g transform="translate(113 122)">
+<path d="M-63 10 Q-62 -21 -36 -27 Q-25 -31 -14 -25 L-16 -16 -11 -9 -18 -4 -13 6 -17 15 Q-44 22 -63 10Z" fill="#F4E5C9" stroke="#995920" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-3 12 L0 3 -5 -7 1 -13 -2 -20 3 -27 Q42 -39 58 -13 Q64 -3 57 11 Q25 21 -3 12Z" fill="#F4E5C9" stroke="#995920" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-38 -23 Q-29 -21 -25 -15 M17 -28 Q29 -25 34 -17" fill="none" stroke="#995920" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-67 20 Q-48 28 -29 33 L-13 33 M65 19 Q49 27 36 32 L21 32" fill="none" stroke="#245E55" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <path d="M443 116 h-34 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M236 116 h-34 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="521" y="180" font-size="25" font-weight="bold">הגרגר</text>
+    <text x="320" y="180" font-size="25" font-weight="bold">הברכה</text>
+    <text x="114" y="180" font-size="25" font-weight="bold">הבציעה</text>
+    <text x="521" y="207" font-size="19">אדמה, גשם ועונה</text>
+    <text x="320" y="207" font-size="19">זיכרון המקור</text>
+    <text x="114" y="207" font-size="19">חלוקה בין סועדים</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="285" viewBox="0 0 640 285" role="img" aria-labelledby="title desc">
+  <title id="title">שלושה גשרים סביב שולחן אחד</title>
+  <desc id="desc">בסוף ארוחה העייפות מזמינה מנוחה, הרצון בקרבה מזמין בקשת עזרה, וסדרי הבית מזמינים חלוקה מוסכמת של העבודה. אפשר להתחיל בכל אחד משלושת הגשרים.</desc>
+  <rect width="640" height="285" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <path d="M341 77 Q422 90 474 148 M445 208 Q320 250 195 208 M165 150 Q214 93 292 76" fill="none" stroke="#CAD8D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M305 110 L313 137 M371 172 L403 172 M236 172 L268 172" fill="none" stroke="#61756D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+    <circle cx="320" cy="170" r="42" fill="#EDF4EF" stroke="none" stroke-width="1"/>
+    <path d="M294 157 H332 V169 Q331 186 315 186 Q300 186 296 172 Z M332 159 q17 -3 12 7 q-3 7 -12 8 M294 191 q20 5 42 0" fill="none" stroke="#245E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="320" y="43" font-size="25" font-weight="bold">בין אדם לעצמו</text>
+    <text x="320" y="72" font-size="21">להכיר בעייפות ולנוח</text>
+    <text x="501" y="165" font-size="25" font-weight="bold">בין אדם לאחר</text>
+    <text x="501" y="197" font-size="21">לבקש עזרה</text>
+    <text x="137" y="165" font-size="25" font-weight="bold">בין אדם לעולם</text>
+    <text x="137" y="197" font-size="20">לחלק את העבודה בבית</text>
+  </g>
+</svg>

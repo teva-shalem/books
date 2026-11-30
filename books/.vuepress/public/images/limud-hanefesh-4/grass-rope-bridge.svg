@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">כיצד עשב נושא גשר</title>
+  <desc id="desc">סיבי עשב מפותלים לחבל, וחבלים נשזרים לכבלים. קהילות משתי גדות הערוץ מעגנות אותם ומחדשות יחד את הגשר מדי שנה. הגשר מוצג באופן סכמטי.</desc>
+  <rect width="640" height="220" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <path d="M47 80 L61 58 77 60 86 70 92 108 80 158 47 165Z" fill="#EDF4EF" stroke="#61756D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M244 83 L252 65 275 61 282 164 259 158 245 115Z" fill="#EDF4EF" stroke="#61756D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M74 64 Q165 129 260 68 M79 91 Q163 149 255 93" fill="none" stroke="#245E55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M83 67 Q168 117 257 67 M83 92 Q165 133 251 93" fill="none" stroke="#245E55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M93.4 75.4 V101.2" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M109.7 83.7 V108.5" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M126.1 90.0 V114.0" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M142.5 94.3 V117.7" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M158.8 96.6 V119.5" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M175.2 96.9 V119.5" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M191.5 95.1 V117.7" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M207.9 91.4 V114.0" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M224.3 85.6 V108.5" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M240.6 77.8 V101.2" fill="none" stroke="#61756D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M68 157 q13 -5 26 0 t26 0 m20 -2 q13 -5 26 0 t26 0 m13 5 q12 -5 26 0" fill="none" stroke="#397680" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M344 124 C352 110 360 102 368 103 S383 99 396 84 S413 69 425 74 S452 70 463 55" fill="none" stroke="#995920" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M343 120 C359 127 369 109 376 100 S392 97 406 90 S419 72 439 68 S452 72 467 59" fill="none" stroke="#245E55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M340 116 C360 120 367 107 379 107 S399 87 411 81 S435 85 442 70 S458 56 466 60" fill="none" stroke="#61756D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M542 132 Q527 89 508 62" fill="none" stroke="#245E55" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M542 132 Q533 89 520 46" fill="none" stroke="#995920" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M542 132 Q539 89 532 62" fill="none" stroke="#245E55" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M542 132 Q545 89 544 46" fill="none" stroke="#995920" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M542 132 Q551 89 556 62" fill="none" stroke="#245E55" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M541 132 Q555 108 562 86" fill="none" stroke="#245E55" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M502 102 h-23 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M325 102 h-25 m7 -5 l-7 5 7 5" fill="none" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="541" y="190" font-size="22" font-weight="bold">סיבי עשב</text>
+    <text x="408" y="190" font-size="22" font-weight="bold">שזירת חבלים</text>
+    <text x="162" y="190" font-size="22" font-weight="bold">גשר בין שתי גדות</text>
+  </g>
+</svg>

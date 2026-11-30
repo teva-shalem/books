@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="323" viewBox="0 0 640 323" role="img" aria-labelledby="title desc">
+  <title id="title">חמש פעולות של יצירה</title>
+  <desc id="desc">האש מבחינה ומחברת, המים משיבים בקצב משתנה, האוויר נע פנימה והחוצה, האדמה נותנת תנאי צמיחה והאתר מציב את המעשה במרחב ובזמן.</desc>
+  <rect width="640" height="323" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <text x="482" y="29" font-size="19" fill="#61756D">היסוד</text>
+    <text x="338" y="29" font-size="19" fill="#61756D">הפעולה בטבע</text>
+    <text x="139" y="29" font-size="19" fill="#61756D">ביחסים</text>
+    <path d="M34 43 H606" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(570 67)">
+<path d="M-12 11 C-24 -1 -7 -10 -6 -20 Q0 -13 1 -5 Q9 -11 8 -16 C26 3 15 19 2 18 Q-7 18 -12 11Z" fill="#F6EBDD" stroke="#995920" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="482" y="75" font-size="23" font-weight="bold">אש</text>
+    <text x="339" y="75" font-size="22">הבחנה וחיבור</text>
+    <text x="139" y="75" font-size="20">לברר מה אירע</text>
+    <path d="M34 99 H606" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(570 123)">
+<path d="M-18 -4 q9 -12 18 0 t18 0 M-18 6 q9 -12 18 0 t18 0" fill="none" stroke="#397680" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="482" y="131" font-size="23" font-weight="bold">מים</text>
+    <text x="339" y="131" font-size="22">קצב ושיבה</text>
+    <text x="139" y="131" font-size="20">לחזור לשיחה בזמן אחר</text>
+    <path d="M34 155 H606" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(570 179)">
+<path d="M-19 -5 h23 q10 0 8 -7 q-2 -5 -7 -2 M-18 3 h32 M-13 10 h11 q10 0 8 6" fill="none" stroke="#245E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="482" y="187" font-size="23" font-weight="bold">אוויר</text>
+    <text x="339" y="187" font-size="22">פנים וחוץ</text>
+    <text x="139" y="187" font-size="20">להקשיב ולהשיב</text>
+    <path d="M34 211 H606" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(570 235)">
+<path d="M-18 10 Q-5 6 18 10 M0 8 V-6 Q-11 -7 -13 -17 Q-2 -17 0 -6 M0 0 Q2 -12 15 -12 Q12 -3 0 0 M0 12 l-5 5 m5 -5 5 6" fill="none" stroke="#245E55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="482" y="243" font-size="23" font-weight="bold">אדמה</text>
+    <text x="339" y="243" font-size="22">תנאי צמיחה</text>
+    <text x="139" y="243" font-size="20">לתת להסכמה מקום בשגרה</text>
+    <path d="M34 267 H606" fill="none" stroke="#CAD8D0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(570 291)">
+<path d="M-19 9 Q-8 -2 2 7 L12 -5 21 7 M-16 13 H20" fill="none" stroke="#61756D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-8" cy="-9" r="5" fill="none" stroke="#995920" stroke-width="2"/>
+</g>
+    <text x="482" y="299" font-size="23" font-weight="bold">אתר</text>
+    <text x="339" y="299" font-size="22">מרחב וזמן</text>
+    <text x="139" y="299" font-size="20">לראות מי מושפע ומתי</text>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="444" viewBox="0 0 660 444" role="img" aria-labelledby="title description">
+  <title id="title">פרקטל עץ החיים הבנוי ממרכבות</title>
+  <desc id="description">מימין מרכבה אחת בהיטל אלכסוני. הנקודה הזהובה היא מעון הקודש ושלושה צירים נפגשים בה. משמאל בנויים הגזע והענפים מזוגות מרכבות. קודקוד של כל אחת מגיע למרכז חברתה. בכל הסתעפות חוזר אותו מבנה בשני ענפים קצרים במחצית, בזווית של שלושים מעלות לכל צד.</desc>
+
+  <defs>
+    <!-- An octahedron seen along a face normal. The dashed triangle lies at the back. -->
+    <g id="unit" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 -60 L52 -30 V30 L0 60 L-52 30 V-30 Z" fill="#f4faf7" fill-opacity=".64"/>
+      <path d="M0 -60 L52 30 H-52 Z" fill="currentColor" fill-opacity=".10"/>
+      <path d="M0 60 L-52 -30 H52 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" opacity=".8"/>
+      <path d="M0 -60 V60 M-52 -30 L52 30 M-52 30 L52 -30" fill="none" stroke="currentColor" stroke-width="1.25" opacity=".7"/>
+      <path d="M0 -60 L52 30 H-52 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M0 -60 L52 -30 V30 L0 60 L-52 30 V-30 Z" fill="none" stroke="currentColor" stroke-width="2.6"/>
+    </g>
+    <circle id="centre" r="4.9" fill="#aa5a16" stroke="#fff" stroke-width="1.4"/>
+    <!-- The two centres are one vertical radius apart. -->
+    <g id="pair">
+      <use xlink:href="#unit" color="#437e80"/>
+      <use xlink:href="#unit" y="-60" color="#24574e"/>
+      <use xlink:href="#centre"/>
+      <use xlink:href="#centre" y="-60"/>
+    </g>
+    <!-- A branch runs from (0,0) to (0,-216), with a pair of radius 45. -->
+    <g id="branch">
+      <path d="M0 0 V-70 M0 -205 V-216" fill="none" stroke="#396a61" stroke-width="3.2" stroke-linecap="round"/>
+      <use xlink:href="#pair" transform="translate(0 -115) scale(.75)"/>
+    </g>
+    <g id="one-fork">
+      <use xlink:href="#branch"/>
+      <g transform="translate(0 -216) scale(.5)">
+        <use xlink:href="#branch" transform="rotate(-30)"/>
+        <use xlink:href="#branch" transform="rotate(30)"/>
+      </g>
+    </g>
+    <g id="two-forks">
+      <use xlink:href="#branch"/>
+      <g transform="translate(0 -216) scale(.5)">
+        <use xlink:href="#one-fork" transform="rotate(-30)"/>
+        <use xlink:href="#one-fork" transform="rotate(30)"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="660" height="444" fill="#fff"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#253d3a">
+    <text x="198" y="32" font-size="24" font-weight="bold">הסתעפות עץ החיים</text>
+    <text x="510" y="32" font-size="24" font-weight="bold">מרכבה אחת</text>
+  </g>
+
+  <!-- The first pair forms the trunk. Eight twigs complete the third fork. -->
+  <g transform="translate(198 451)">
+    <path d="M0 -205 V-216" fill="none" stroke="#396a61" stroke-width="3.2" stroke-linecap="round"/>
+    <use xlink:href="#pair" transform="translate(0 -115) scale(.75)"/>
+    <g transform="translate(0 -216) scale(.5)">
+      <use xlink:href="#two-forks" transform="rotate(-30)"/>
+      <use xlink:href="#two-forks" transform="rotate(30)"/>
+    </g>
+  </g>
+
+  <path d="M365 66 V390" fill="none" stroke="#d9e1dd" stroke-width="1"/>
+  <g transform="translate(510 205) scale(1.52)" color="#24574e">
+    <use xlink:href="#unit"/>
+    <use xlink:href="#centre"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="19" direction="rtl" fill="#294641">
+    <circle cx="564" cy="341" r="5.4" fill="#aa5a16"/>
+    <text x="550" y="347" text-anchor="start">מעון הקודש</text>
+    <path d="M555 376 H575" stroke="#24574e" stroke-width="2"/>
+    <text x="545" y="382" text-anchor="start">ציר בין קודקודים</text>
+  </g>
+</svg>

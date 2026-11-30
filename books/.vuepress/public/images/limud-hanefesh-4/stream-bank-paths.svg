@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" role="img" aria-labelledby="title desc">
+  <title id="title">שתי אפשרויות לשביל אל התצפית</title>
+  <desc id="desc">מפת המחשה של מיזם הלימוד בעמק. בשביל הקיים יש קטע אבני המקשה על תנועה בכיסא גלגלים. תוואי מתון יותר קרוב לצמחייה המייצבת את הגדה. את החלופה הבאה יבררו המשתמשים ומטפלי הנחל יחד.</desc>
+  <rect width="640" height="330" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <path d="M17 94 C86 61 132 116 190 108 S295 47 340 67 S411 106 456 82 S567 40 621 54" fill="none" stroke="#CAD8D0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 110 C86 83 142 129 191 122 S294 74 338 85 S414 125 461 102 S555 64 622 67" fill="none" stroke="#CAD8D0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 122 C78 104 132 146 192 133 S287 96 335 101 S416 143 471 114 S572 89 622 87" fill="none" stroke="#CAD8D0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 224 Q87 193 136 205 Q173 200 199 182 Q234 157 281 153 Q323 145 358 160 Q397 177 417 189 Q442 192 464 182 Q439 209 407 200 Q366 193 346 182 Q297 165 264 178 Q223 188 189 207 Q136 233 91 222 Q61 222 30 229Z" fill="#D7E6CF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M13 235 C80 220 133 237 187 213 S289 166 353 188 S441 226 496 192 S574 159 627 167 L627 190 C565 184 550 190 508 214 S418 245 347 214 S239 218 192 237 S75 247 13 261Z" fill="#CCE4E6" stroke="#6F99A0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 213 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M145 208 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M173 200 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M199 188 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M223 176 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M248 169 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M274 164 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300 161 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M325 163 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M349 170 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M375 179 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#61756D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M400 188 l-4 -8 m4 8 2 -12 m-2 12 6 -6" fill="none" stroke="#245E55" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M541 107 C486 103 404 103 344 109 S190 121 99 153" fill="none" stroke="#61756D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+    <path d="M541 107 C488 123 445 165 398 176 S303 142 254 159 S176 197 139 185 Q112 177 99 153" fill="none" stroke="#995920" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M274 114 l3 -3 4 2 -1 3 -5 1Z" fill="#FFFFFF" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M270 107 l3 -3 4 2 -1 3 -5 1Z" fill="#FFFFFF" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M260 115 l3 -3 4 2 -1 3 -5 1Z" fill="#FFFFFF" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M258 104 l3 -3 4 2 -1 3 -5 1Z" fill="#FFFFFF" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M250 113 l3 -3 4 2 -1 3 -5 1Z" fill="#FFFFFF" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="541" cy="107" r="5" fill="#245E55" stroke="#FFFFFF" stroke-width="1.4"/>
+    <circle cx="99" cy="153" r="5" fill="#245E55" stroke="#FFFFFF" stroke-width="1.4"/>
+    <rect x="464" y="57" width="133" height="30" rx="8" fill="#FFFFFF" stroke="none"/>
+    <text x="531" y="79" font-size="21" font-weight="bold">בית הלימוד</text>
+    <rect x="39" y="102" width="86" height="29" rx="8" fill="#FFFFFF" stroke="none"/>
+    <text x="83" y="123" font-size="20" font-weight="bold">תצפית</text>
+    <rect x="228" y="66" width="102" height="25" rx="7" fill="#FFFFFF" stroke="none"/>
+    <text x="279" y="85" font-size="18">קטע אבני</text>
+    <path d="M278 90 l-11 12" fill="none" stroke="#61756D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="509" y="240" font-size="19" fill="#397680">נחל</text>
+    <path d="M550 275 H608" fill="none" stroke="#61756D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+    <text x="456" y="282" font-size="20">השביל הקיים</text>
+    <path d="M234 275 H293" fill="none" stroke="#995920" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="133" y="282" font-size="20">תוואי בשולי הסבך</text>
+    <text x="320" y="316" font-size="17" fill="#61756D">מפת המחשה של העמק המתואר בפרק</text>
+  </g>
+</svg>
