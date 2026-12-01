@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="458" viewBox="0 0 600 458" role="img" aria-labelledby="title desc" xml:lang="he">
+  <title id="title">שלוש דרכים של השפעה הדדית</title>
+  <desc id="desc">בכל שורה הולכים תחילה מימין לשמאל וחוזרים משמאל לימין. בין שני אנשים עוברת עדות, בין אדם לקבוצה משתנים תנאי פעולה, ובין קבוצות עוברים משאבים וידיעות וחוזרת תשובה על מה שהגיע.</desc>
+  <defs>
+    <marker id="forward" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#245E55" stroke-width="1.8"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#92512F" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="600" height="458" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <rect x="8" y="8" width="584" height="142" rx="14" fill="#F4F7F4"/>
+    <text x="300" y="34" font-size="23" font-weight="bold">בין אדם לאדם</text>
+    <rect x="448" y="65" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <rect x="20" y="65" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <text x="514" y="99" font-size="21" font-weight="bold">אדם אחד</text>
+    <text x="86" y="99" font-size="21" font-weight="bold">אדם אחר</text>
+    <text x="300" y="68" font-size="20" fill="#245E55">מספר מה חווה</text>
+    <path d="M441 78 H160" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M159 103 H439" fill="none" stroke="#92512F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#return)"/>
+    <text x="300" y="130" font-size="20" fill="#813F24">משיב מניסיונו</text>
+    <rect x="8" y="158" width="584" height="142" rx="14" fill="#F4F7F4"/>
+    <text x="300" y="184" font-size="23" font-weight="bold">בין הפרט למערכת</text>
+    <rect x="448" y="215" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <rect x="20" y="215" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <text x="514" y="249" font-size="21" font-weight="bold">אדם</text>
+    <text x="86" y="249" font-size="21" font-weight="bold">קבוצה</text>
+    <text x="300" y="218" font-size="20" fill="#245E55">מצביע על צורך</text>
+    <path d="M441 228 H160" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M159 253 H439" fill="none" stroke="#92512F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#return)"/>
+    <text x="300" y="280" font-size="20" fill="#813F24">משנה את תנאי הפעולה</text>
+    <rect x="8" y="308" width="584" height="142" rx="14" fill="#F4F7F4"/>
+    <text x="300" y="334" font-size="23" font-weight="bold">בין מערכת למערכת</text>
+    <rect x="448" y="365" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <rect x="20" y="365" width="132" height="54" rx="25" fill="#DCEAE2"/>
+    <text x="514" y="399" font-size="21" font-weight="bold">קבוצה אחת</text>
+    <text x="86" y="399" font-size="21" font-weight="bold">קבוצה אחרת</text>
+    <text x="300" y="368" font-size="20" fill="#245E55">מעבירה משאב או ידיעה</text>
+    <path d="M441 378 H160" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M159 403 H439" fill="none" stroke="#92512F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#return)"/>
+    <text x="300" y="430" font-size="20" fill="#813F24">מדווחת מה הגיע ומה חסר</text>
+  </g>
+</svg>

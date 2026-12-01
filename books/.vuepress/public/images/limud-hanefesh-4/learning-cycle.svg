@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="505" viewBox="0 0 600 505" role="img" aria-labelledby="title desc" xml:lang="he">
+  <title id="title">מן היחיד אל המערכת ובחזרה</title>
+  <desc id="desc">המסלול מתחיל מימין למעלה, יורד בארבע המכפלות הראשונות ועולה משמאל דרך ארבע המכפלות הבאות אל המערכת. הקשת העליונה מראה כיצד המערכת משנה את תנאי הפעולה של היחיד.</desc>
+  <defs>
+    <marker id="forward" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#245E55" stroke-width="1.8"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#92512F" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="600" height="505" fill="#FFFFFF"/>
+  <g font-family="Arial, sans-serif" fill="#233D39" direction="rtl" text-anchor="middle">
+    <path d="M461 129 V155" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M139 161 V135" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M461 219 V245" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M139 251 V225" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M461 309 V335" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M139 341 V315" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M461 399 V425" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M139 431 V405" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M334 460 H271" fill="none" stroke="#245E55" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#forward)"/>
+    <path d="M139 71 V53 Q139 45 147 45 H453 Q461 45 461 53 V66" fill="none" stroke="#92512F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#return)"/>
+    <text x="300" y="28" font-size="22" fill="#813F24">תנאים חדשים לפעולת היחיד</text>
+    <rect x="336" y="71" width="250" height="58" rx="12" fill="#D9E8DF"/>
+    <text x="461" y="108" font-size="22" font-weight="bold">קיום סובייקטיבי</text>
+    <rect x="336" y="161" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="564" cy="190" r="14.5" fill="#245E55"/>
+    <text x="564" y="197" font-size="20" fill="#FFFFFF" font-weight="bold">1</text>
+    <text x="446" y="198" font-size="22">מחשבה, דיבור ומעשה</text>
+    <rect x="336" y="251" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="564" cy="280" r="14.5" fill="#245E55"/>
+    <text x="564" y="287" font-size="20" fill="#FFFFFF" font-weight="bold">2</text>
+    <text x="446" y="275" font-size="21">בין אדם לעצמו,</text>
+    <text x="446" y="299" font-size="21">לאחר ולעולם</text>
+    <rect x="336" y="341" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="564" cy="370" r="14.5" fill="#245E55"/>
+    <text x="564" y="377" font-size="20" fill="#FFFFFF" font-weight="bold">3</text>
+    <text x="446" y="378" font-size="22">עולם, שנה ונפש</text>
+    <rect x="336" y="431" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="564" cy="460" r="14.5" fill="#245E55"/>
+    <text x="564" y="467" font-size="20" fill="#FFFFFF" font-weight="bold">4</text>
+    <text x="446" y="468" font-size="22">חמשת היסודות</text>
+    <rect x="14" y="431" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="242" cy="460" r="14.5" fill="#245E55"/>
+    <text x="242" y="467" font-size="20" fill="#FFFFFF" font-weight="bold">5</text>
+    <text x="124" y="468" font-size="22">מבנה המרכבה</text>
+    <rect x="14" y="341" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="242" cy="370" r="14.5" fill="#245E55"/>
+    <text x="242" y="377" font-size="20" fill="#FFFFFF" font-weight="bold">6</text>
+    <text x="124" y="378" font-size="22">הדינמיקה הדו־שלבית</text>
+    <rect x="14" y="251" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="242" cy="280" r="14.5" fill="#245E55"/>
+    <text x="242" y="287" font-size="20" fill="#FFFFFF" font-weight="bold">7</text>
+    <text x="124" y="288" font-size="22">מודל הפעימה</text>
+    <rect x="14" y="161" width="250" height="58" rx="12" fill="#EDF3EE"/>
+    <circle cx="242" cy="190" r="14.5" fill="#245E55"/>
+    <text x="242" y="197" font-size="20" fill="#FFFFFF" font-weight="bold">8</text>
+    <text x="124" y="198" font-size="22">המיפוי הפרקטלי</text>
+    <rect x="14" y="71" width="250" height="58" rx="12" fill="#D9E8DF"/>
+    <text x="139" y="108" font-size="22" font-weight="bold">מערכת אורגנית כללית</text>
+  </g>
+</svg>
