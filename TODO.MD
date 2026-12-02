@@ -1,5 +1,4 @@
 * add padding and white bg to zoomed pics?
-* add oxford comma to alts
 * Navbar links feature flag
 * datePublished locale
 * add outline to generated
