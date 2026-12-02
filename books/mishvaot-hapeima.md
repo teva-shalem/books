@@ -4,7 +4,7 @@ description: המדע חוצה הזמן של המספרים. נוסחאות גי
 permalink: /mishvaot-hapeima
 author: דוד ישראל כהן ואור לנדאו
 subtitle: מעשה המרכבה
-datePublished: 21/6/2020
+datePublished: 2020-06-21
 ---
 <Book>
 <template v-slot:header>
@@ -15,7 +15,7 @@ datePublished: 21/6/2020
   </hgroup>
 </template>
 
-התעדכן לאחרונה: <time>21/6/2020</time>
+התעדכן לאחרונה: <time datetime="2020-06-21">21/6/2020</time>
 
 תל אביב, דוד ישראל כהן ואור לנדאו
 בית ספר פעימה

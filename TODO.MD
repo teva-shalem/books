@@ -1,8 +1,6 @@
 * Navbar links feature flag
-* datePublished locale
 * add outline to generated
 * generate robots.txt
-* add datetime to <time>
 * assistant variable fonts
 * manifest.js lang constants
 * add dialog to app

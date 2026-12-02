@@ -4,14 +4,14 @@ description: תפישה חדשנית של התמרת משבר לצמיחה בח�
 permalink: /slideshow
 author: דוד ישראל כהן ואור לנדאו
 subtitle: iבולוציה
-datePublished: 12/7/2020
+datePublished: 2020-07-12
 ---
 <Book>
 <template v-slot:header>
   <hgroup>
     <h1>iבולוציה על פי טבע שלם</h1>
     <p class="h3">מצגת מאת דוד ישראל כהן ואור לנדאו</p>
-    <p class="h4"><time>12/07/2020</time> תל אביב</p>
+    <p class="h4"><time datetime="2020-07-12">12/07/2020</time> תל אביב</p>
   </hgroup>
 </template>
 
