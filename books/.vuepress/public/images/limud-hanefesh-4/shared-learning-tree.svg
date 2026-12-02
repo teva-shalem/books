@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="484" viewBox="0 0 720 484" role="img" aria-labelledby="title desc">
+  <title id="title">עץ התשתית המשותפת</title>
+  <desc id="desc">מן השורשים שהם ספרי הטבעדינמיקה עולה גזע הלימוד, וממנו מסתעפים ענפי היישום. על הענפים מבשילים פירות הריפוי, תיקון השבר וההמשכיות למעגלים ולדורות נוספים.</desc>
+  <defs>
+    <path id="leaf" d="M0 0 Q-14 -21 -34 -16 Q-25 5 0 0Z" fill="#56836a"/>
+    <g id="fruit">
+      <path d="M0 2 Q-1 -5 3 -10" fill="none" stroke="#49634a" stroke-width="2.4"/>
+      <circle cy="12" r="10" fill="#de9749" stroke="#864c22" stroke-width="1.7"/>
+    </g>
+  </defs>
+  <rect width="720" height="484" fill="#fff"/>
+  <path d="M23 357 Q129 349 222 355 T426 355" fill="none" stroke="#b8c2a5" stroke-width="2"/>
+  <g fill="none" stroke="#886448" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M219 336 C220 366 196 385 164 396 S103 411 69 424 M216 356 C197 382 205 394 186 415 L164 443 M221 352 C233 381 246 396 278 415 L319 436 M225 354 C241 371 274 373 310 388 S358 408 387 410" stroke-width="7"/>
+    <path d="M166 396 Q137 395 115 382 M130 406 Q117 421 111 439 M191 408 Q167 419 148 419 M248 395 Q247 424 260 444 M280 415 Q303 414 318 417 M313 389 Q342 385 359 389 M356 405 Q367 419 380 426" stroke-width="3.5"/>
+  </g>
+  <path d="M198 362 C217 327 205 298 208 267 Q211 233 191 210 C172 192 143 180 124 158 Q146 175 181 186 Q202 193 214 207 Q219 175 207 144 Q199 121 197 102 Q209 130 216 139 Q229 158 229 182 Q242 157 253 128 Q255 147 247 174 C241 190 234 204 233 224 Q258 203 277 186 Q298 168 324 158 Q307 172 293 188 C272 211 239 225 235 250 C225 292 227 325 243 362 Q222 350 198 362Z" fill="#796247"/>
+  <g fill="none" stroke="#476b51" stroke-linecap="round">
+    <path d="M161 182 Q126 174 100 147 T62 122 M139 170 Q116 163 94 166 L64 162 M188 195 Q186 165 167 141 T142 104 M210 155 Q183 132 174 106 L167 82 M213 151 Q220 122 214 94 L216 64 M231 195 Q255 161 266 118 T290 81 M241 183 Q270 151 303 136 L329 111 M273 191 Q305 169 336 174 T378 159 M302 173 Q329 150 344 135" stroke-width="5"/>
+    <path d="M101 148 Q98 125 85 110 M123 163 Q109 163 101 182 M168 141 Q145 130 130 134 M178 116 Q187 105 185 93 M265 120 Q253 97 258 78 M290 141 Q300 125 297 110 M337 174 Q349 187 364 187 M215 94 Q201 82 199 66" stroke-width="3"/>
+  </g>
+  <g>
+    <use href="#leaf" transform="translate(70 126) rotate(9)"/>
+    <use href="#leaf" transform="translate(90 117) rotate(35)"/>
+    <use href="#leaf" transform="translate(82 165) rotate(-34)"/>
+    <use href="#leaf" transform="translate(105 178) rotate(-60) scale(.74)"/>
+    <use href="#leaf" transform="translate(145 110) rotate(26)"/>
+    <use href="#leaf" transform="translate(143 131) rotate(-15) scale(.8)"/>
+    <use href="#leaf" transform="translate(173 92) rotate(49)"/>
+    <use href="#leaf" transform="translate(185 99) rotate(113) scale(.72)"/>
+    <use href="#leaf" transform="translate(215 71) rotate(69)"/>
+    <use href="#leaf" transform="translate(208 82) rotate(-4) scale(.74)"/>
+    <use href="#leaf" transform="translate(258 84) rotate(69) scale(.80)"/>
+    <use href="#leaf" transform="translate(283 90) rotate(131)"/>
+    <use href="#leaf" transform="translate(300 134) rotate(155) scale(.80)"/>
+    <use href="#leaf" transform="translate(323 119) rotate(126)"/>
+    <use href="#leaf" transform="translate(341 140) rotate(145)"/>
+    <use href="#leaf" transform="translate(371 164) rotate(156)"/>
+    <use href="#leaf" transform="translate(359 184) rotate(183) scale(.75)"/>
+  </g>
+  <use href="#fruit" x="64" y="163"/>
+  <use href="#fruit" x="133" y="134"/>
+  <use href="#fruit" x="217" y="68"/>
+  <use href="#fruit" x="295" y="112"/>
+  <use href="#fruit" x="365" y="188"/>
+  <g fill="none" stroke="#9baba0" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M308 124 H390 L423 77 H465"/>
+    <path d="M319 173 L397 187 H465"/>
+    <path d="M232 280 H465"/>
+    <path d="M315 393 L390 410 H465"/>
+  </g>
+  <g font-family="Arial, sans-serif" direction="rtl" text-anchor="middle" fill="#203e39">
+    <g font-size="24" font-weight="bold">
+      <text x="586" y="59">הפירות · ריפוי</text>
+      <text x="586" y="183">הענפים · היישום</text>
+      <text x="586" y="276">הגזע · הלימוד</text>
+      <text x="586" y="404">השורשים</text>
+    </g>
+    <g font-size="18">
+      <text x="586" y="85">תיקון השבר והמשכיות</text>
+      <text x="586" y="109">למעגלים ולדורות נוספים</text>
+      <text x="586" y="208">מעשים בחיי האדם והחברה</text>
+      <text x="586" y="301">קריאה והתנסות יחד</text>
+      <text x="586" y="431">ספרי הטבעדינמיקה</text>
+    </g>
+  </g>
+</svg>

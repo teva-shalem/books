@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="472" viewBox="0 0 720 472" role="img" aria-labelledby="title desc">
+  <title id="title">מן הלומד אל המועצות ובחזרה</title>
+  <desc id="desc">קוראים מלמטה. לומדים מצטרפים לקבוצות מקומיות, כמה קבוצות מתכנסות למועצה אזורית ומועצות אזוריות יכולות להקים מועצה מדינית. החצים הירוקים עולים עם השאלות והעדויות. החצים המקווקווים מדגימים נתיב חזרה של מענה ושירות ממועצה מדינית עד לומד יחיד, שממנו יגיע המשוב הבא.</desc>
+  <defs>
+    <marker id="up" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 L2.6 5Z" fill="#32685d"/>
+    </marker>
+    <marker id="back" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 L2.6 5Z" fill="#97521e"/>
+    </marker>
+    <g id="learner" stroke="#315e54" stroke-width="2.2">
+      <circle cy="-8" r="7" fill="#f3f7ef"/>
+      <path d="M-12 11 Q-11 1 0 1 Q11 1 12 11 Q0 15 -12 11Z" fill="#d5e7d9"/>
+    </g>
+  </defs>
+  <rect width="720" height="472" fill="#fff"/>
+  <g fill="none" stroke="#32685d" stroke-width="2.3" stroke-linecap="round" marker-end="url(#up)">
+    <path d="M52 324 Q54 300 77 279"/>
+    <path d="M128 324 Q126 300 105 279"/>
+    <path d="M212 324 Q215 300 237 279"/>
+    <path d="M288 324 Q286 300 264 279"/>
+    <path d="M430 324 Q432 300 453 279"/>
+    <path d="M506 324 Q503 300 482 279"/>
+    <path d="M584 324 Q586 298 610 279"/>
+    <path d="M657 324 Q651 300 633 279"/>
+    <path d="M89 235 Q91 207 160 175"/>
+    <path d="M249 235 Q249 207 204 175"/>
+    <path d="M468 235 Q468 206 512 175"/>
+    <path d="M623 235 Q621 206 559 175"/>
+    <path d="M181 130 Q187 96 315 72"/>
+    <path d="M536 130 Q527 96 403 72"/>
+  </g>
+  <g fill="none" stroke="#97521e" stroke-width="2.7" stroke-dasharray="6 4" stroke-linecap="round" marker-end="url(#back)">
+    <path d="M426 72 Q549 88 559 130"/>
+    <path d="M578 175 Q642 203 647 235"/>
+    <path d="M650 279 Q677 299 661 324"/>
+  </g>
+  <g stroke="#427467" stroke-width="1.8">
+    <rect x="249" y="24" width="222" height="45" rx="20" fill="#e4eee8"/>
+    <g fill="#f1f6ef">
+      <rect x="82" y="133" width="198" height="40" rx="17"/>
+      <rect x="437" y="133" width="198" height="40" rx="17"/>
+    </g>
+    <g fill="#f8faf6">
+      <rect x="20" y="238" width="140" height="38" rx="14"/>
+      <rect x="179" y="238" width="140" height="38" rx="14"/>
+      <rect x="398" y="238" width="140" height="38" rx="14"/>
+      <rect x="553" y="238" width="140" height="38" rx="14"/>
+    </g>
+  </g>
+  <g fill="#213f38" direction="rtl" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="360" y="54" font-size="24" font-weight="bold">מועצה מדינית</text>
+    <g font-size="21" font-weight="bold">
+      <text x="181" y="160">מועצה אזורית</text>
+      <text x="536" y="160">מועצה אזורית</text>
+    </g>
+    <g font-size="19">
+      <text x="90" y="264">קבוצה מקומית</text>
+      <text x="249" y="264">קבוצה מקומית</text>
+      <text x="468" y="264">קבוצה מקומית</text>
+      <text x="623" y="264">קבוצה מקומית</text>
+    </g>
+  </g>
+  <g>
+    <use href="#learner" x="52" y="345"/>
+    <use href="#learner" x="128" y="345"/>
+    <use href="#learner" x="212" y="345"/>
+    <use href="#learner" x="288" y="345"/>
+    <use href="#learner" x="430" y="345"/>
+    <use href="#learner" x="506" y="345"/>
+    <use href="#learner" x="584" y="345"/>
+    <use href="#learner" x="657" y="345"/>
+  </g>
+  <g direction="rtl" font-family="Arial, sans-serif" text-anchor="middle" fill="#213f38">
+    <text x="360" y="385" font-size="21" font-weight="bold">הלומדים והמיישמים בסביבת חייהם</text>
+    <text x="521" y="440" font-size="18">צורך, עדות ומשוב מן היחיד</text>
+    <text x="194" y="440" font-size="18">מענה ומשאבים בחזרה ליחיד</text>
+  </g>
+  <path d="M658 450 V420" stroke="#32685d" stroke-width="2.4" marker-end="url(#up)"/>
+  <path d="M334 420 V450" stroke="#97521e" stroke-width="2.7" stroke-dasharray="6 4" marker-end="url(#back)"/>
+</svg>
