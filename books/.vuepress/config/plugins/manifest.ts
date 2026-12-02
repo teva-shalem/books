@@ -4,6 +4,7 @@ import type {Plugin} from 'vuepress-types'
 import fs from 'fs'
 import path from 'path'
 import {siteThemeColor} from '../attrs'
+import {getDirection, getLang} from '../../common/lang'
 
 const icon = (size: `${number}x${number}`, maskable = false) => ({
   src    : `images/pwa/icon-${size}${maskable ? '-maskable' : ''}.png`,
@@ -16,8 +17,8 @@ const manifest = {
   name            : 'טבע שלם - טבעדינמיקה',
   short_name      : 'טבעדינמיקה',
   description     : 'מערכת יחסים מופלאה, יחידה וקדושה, של הקליפות עם הלב. של האור ההולך וחוזר',
-  dir             : 'rtl',
-  lang            : 'he',
+  dir             : getDirection('hebrew'),
+  lang            : getLang('hebrew'),
   theme_color     : siteThemeColor,
   background_color: siteThemeColor,
   display_override: ['minimal-ui', 'browser'],
