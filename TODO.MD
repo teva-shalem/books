@@ -1,4 +1,3 @@
-* add padding and white bg to zoomed pics?
 * Navbar links feature flag
 * datePublished locale
 * add outline to generated
