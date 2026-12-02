@@ -4,6 +4,7 @@ import {components, pwa, ts, siteUrl} from '../attrs'
 import {pageMetaPlugin} from './pageMeta'
 import {pageDataPlugin} from './pageData'
 import {manifestPlugin} from './manifest'
+import {robotsTxtPlugin} from './robotsTxt'
 
 export const plugins: UserPlugins = [
   ['@vuepress/register-components', components],
@@ -16,4 +17,5 @@ export const plugins: UserPlugins = [
   pageDataPlugin,
   pageMetaPlugin,
   manifestPlugin,
+  robotsTxtPlugin,
 ]

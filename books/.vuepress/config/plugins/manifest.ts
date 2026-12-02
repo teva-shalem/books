@@ -59,7 +59,8 @@ const plugin: Plugin = (options, ctx) => ({
 
     fs.writeFileSync(
       output,
-      JSON.stringify(manifest, null, 1),
+      // eslint-disable-next-line @typescript-eslint/no-magic-numbers
+      JSON.stringify(manifest, null, 2),
     )
   },
 })
