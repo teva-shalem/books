@@ -1,5 +1,4 @@
 * add padding and white bg to zoomed pics?
-* replace אן and אם with N and m
 * add oxford comma to alts
 * Navbar links feature flag
 * datePublished locale

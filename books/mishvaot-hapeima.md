@@ -42,13 +42,13 @@ datePublished: 21/6/2020
 
 ## האחד - פרי הדעת - אש - תזה - בורא השראה - II
 
-<Pic path="mishvaot-hapeima/equation-one.jpg" alt="אם בחזקת אן שווה אחד"/>
+<Pic path="mishvaot-hapeima/equation-one.jpg" alt="M בחזקת N שווה אחד"/>
 
 בגאומטריה המקודשת: פרח החיים
 
 ### הקבוע N
 
-<Pic path="mishvaot-hapeima/constant-n.jpg" alt="אן שווה שש ועוד אחד, בחזקת אן קטן"/>
+<Pic path="mishvaot-hapeima/constant-n.jpg" alt="N שווה שש ועוד אחד, בחזקת n קטן"/>
 
 ***N*** זה כל המרכבות יחד
 ***n*** זה מרכבה אחת
@@ -70,17 +70,17 @@ datePublished: 21/6/2020
 
 ## שרטוט 1: מיפוי המרכבה עפ״י ספר היצירה
 
-<Pic path="mishvaot-hapeima/merkavah-mapping.jpg" print-fill alt='ל"ב נתיבות פליאות חכמה ע"ג האן'/>
+<Pic path="mishvaot-hapeima/merkavah-mapping.jpg" print-fill alt='ל"ב נתיבות פליאות חכמה ע"ג הN'/>
 
 ## טבלה 1: פירוט ערכי כל האותיות עפ״י ספר היצירה
 
-<Pic path="mishvaot-hapeima/merkavah-letter-values.jpg" print-fill alt="תלת מימדי איכויות האן"/>
+<Pic path="mishvaot-hapeima/merkavah-letter-values.jpg" print-fill alt="תלת מימדי איכויות הN"/>
 
 כל אוסף הנתונים המרכיבים מרכבה ברגע נתון הוא הצורה של המרכבה. הצורה נקבעת מתוך הפוטנציאליות עפ״י הערכים של כל אחד מהמימדים. 
 
 ### הקבוע M
 
-<Pic path="mishvaot-hapeima/constant-m.jpg" alt="אם שווה שתים עשרה בחזקת אן קטן"/>
+<Pic path="mishvaot-hapeima/constant-m.jpg" alt="M שווה שתים עשרה בחזקת n קטן"/>
 
 ***M*** זה כל המערכות יחד
 ***m*** זה מערכת אחת
@@ -103,7 +103,7 @@ z נובע ממכפלה של כל ערכי x וy:
 
 ## טבלה 2: ערכי צירי המערכת
 
-<Pic path="mishvaot-hapeima/system-axes-values.jpg" print-fill alt="העולם שבין אן לאן"/>
+<Pic path="mishvaot-hapeima/system-axes-values.jpg" print-fill alt="העולם שבין N לM"/>
 
 כל נקודה - מרכבה - אחת היא כל הסיפור כולו.
 
@@ -133,7 +133,7 @@ z נובע ממכפלה של כל ערכי x וy:
 
 <Blockquote><p>״בית ואם בישראל״</p></Blockquote>
 
-<Pic path="mishvaot-hapeima/variable-m.jpg" alt="אם קטן שווה אן קטן בחזקת שתיים"/>
+<Pic path="mishvaot-hapeima/variable-m.jpg" alt="m קטן שווה n קטן בחזקת שתיים"/>
 
 המערכת נובעת ממכפלה של מרכבה במרכבה בזווית של 90 מעלות בין 2 צירי הz2 שלהן. בכל מרכז משותף של 2 מרכבות מתהווה מערכת ([ראו שרטוט 3](#שרטוט-3-מיפוי-המערכת-או-עץ-המלך)).
 
@@ -288,7 +288,7 @@ i קיים במרכז כל מרכבה
 כל ישות היא מרכבה
 
 <div class="finale-equations">
-  <Pic path="mishvaot-hapeima/equation-soul.jpg" alt="אם קטן ועוד איי שווה נפש"/>
+  <Pic path="mishvaot-hapeima/equation-soul.jpg" alt="m קטן ועוד איי שווה נפש"/>
   <Pic path="mishvaot-hapeima/equation-human.jpg" alt="השראה (אחד) כפול נעורים (אפס) כפול מרחב (שתיים) כפול אדמה (ארבע) שווה אדם"/>
   <Pic path="mishvaot-hapeima/equation-way.jpg" alt="מרחב כפול אדמה שווה דרך"/>
   <Pic path="mishvaot-hapeima/equation-maaseh-merkavah.jpg" alt="נפש כפול אדם כפול דרך שווה מעשה המרכבה"/>
