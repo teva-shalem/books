@@ -1,7 +1,6 @@
 import type {PageFrontmatter} from 'vuepress-types'
 import {siteDescription, siteTitle} from './attrs'
-
-type Language = 'english' | 'hebrew'
+import {Language} from '../common/lang'
 
 export interface Frontmatter {
   permalink: string
@@ -14,18 +13,6 @@ export interface Frontmatter {
   series?: [string, number]
   language: Language
   meta?: Record<string, string>[]
-}
-
-const LANGUAGES = {
-  english: {locale: 'en_IL', lang: 'en'},
-  hebrew : {locale: 'he_IL', lang: 'he'},
-}
-
-export const getLocale = (language: Language) => {
-  return LANGUAGES[language].locale
-}
-export const getLang = (language: Language) => {
-  return LANGUAGES[language].lang
 }
 
 const FRONTMATTER_DEFAULTS = {

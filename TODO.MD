@@ -6,5 +6,4 @@
 * add dialog to app
 * float inline-end: simplify
 * css color vars duplicates
-* move LANGUAGES to common/language.ts
 * cleanup pageMetaMixin escaping

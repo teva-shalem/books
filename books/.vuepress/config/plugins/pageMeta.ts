@@ -1,9 +1,10 @@
 import type {Page, PageFrontmatter, Plugin} from 'vuepress-types'
 import type {PluginTuple} from '@vuepress/types'
 
-import {type Frontmatter, buildFrontmatter, getLang, getLocale} from '../frontmatter'
-import {siteTitle, siteUrl} from '../attrs'
 import path from 'path'
+import {type Frontmatter, buildFrontmatter} from '../frontmatter'
+import {siteTitle, siteUrl} from '../attrs'
+import {getLang, getLocale} from '../../common/lang'
 
 const getPageUrl = (pagePath: string) => `${siteUrl}${pagePath}`
 const getImageUrl = (coverFile: string) => `${siteUrl}/images/${coverFile}`
