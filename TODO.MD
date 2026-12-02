@@ -3,6 +3,5 @@
 * generate robots.txt
 * assistant variable fonts
 * add dialog to app
-* float inline-end: simplify
 * css color vars duplicates
 * cleanup pageMetaMixin escaping
