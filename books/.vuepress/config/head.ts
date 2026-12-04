@@ -2,6 +2,10 @@ import type {HeadTags} from '@vuepress/types'
 import {siteThemeColor} from './attrs'
 
 export const head: HeadTags = [
+  ['style', {}, `:root {
+    --color-theme: ${siteThemeColor};
+  }`],
+
   ['link', {rel: 'manifest', href: '/manifest.json'}],
   ['meta', {name: 'theme-color', content: siteThemeColor}],
 
