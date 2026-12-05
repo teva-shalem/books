@@ -29,6 +29,8 @@ export const printOptions = {
 export const preparePage = async(page, url) => {
   await page.setViewport({width: 1200, height: 800})
   await page.goto(url, {waitUntil: 'networkidle2', timeout: PAGE_TIMEOUT_MS})
+  await page.emulateMediaType('print')
+  await page.evaluate(async() => { await document.fonts.ready })
 }
 
 export const withPdfBrowser = async(task) => {

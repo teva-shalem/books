@@ -102,15 +102,10 @@ const addBookmarks = (document, entries) => {
   document.catalog.set(PDFName.of('Outlines'), rootRef)
 }
 
-const preparePrintPage = async(page, url) => {
-  await preparePage(page, url)
-  await page.emulateMediaType('print')
-}
-
 const bookmarkBook = async(browser, url, file) => {
   const page = await browser.newPage()
   try {
-    await preparePrintPage(page, url)
+    await preparePage(page, url)
     const headings = await page.evaluate(readHeadings, GENERATED_HEADING_PREFIX)
     // Chromium resolves the heading positions in a temporary print. Keep the original pages.
     const probe = await PDFDocument.load(await page.pdf(printOptions), {updateMetadata: false})
@@ -130,7 +125,7 @@ const bookmarkBook = async(browser, url, file) => {
 const bookmarkWebsite = async(browser, origin, outputDir, books) => {
   const page = await browser.newPage()
   try {
-    await preparePrintPage(page, `${origin}/`)
+    await preparePage(page, `${origin}/`)
     const title = await page.$eval('main h1', heading => heading.innerText.trim())
     const file = path.join(outputDir, 'tevadynamica.pdf')
     const document = await PDFDocument.load(await fs.readFile(file), {updateMetadata: false})

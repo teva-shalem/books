@@ -1,7 +1,7 @@
 @media print {
   @page {
     size: a5 portrait;
-    margin: 10mm 8mm;
+    margin: 10mm 7.95mm;
 
     @bottom-center {
       content: counter(page);
