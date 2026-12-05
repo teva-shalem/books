@@ -2,6 +2,11 @@
   @page {
     size: a5 portrait;
     margin: 10mm 8mm;
+
+    @bottom-center {
+      content: counter(page);
+      font-size: 10pt;
+    }
   }
 
   .navbar,
