@@ -6,7 +6,7 @@
   "scripts": {
     "prepare": "husky install",
     "dev": "vuepress dev books --no-clear-screen",
-    "generate-pdfs": "node scripts/generate-pdfs.js",
+    "generate-pdfs": "node scripts/generate-pdfs.js && node scripts/bookmark-pdfs.js",
     "zip-offline": "node scripts/zip-offline.js",
     "lint:code": "eslint --ext .js,.cjs,.ts,.vue .",
     "lint:type": "vue-tsc -p books/.vuepress",
