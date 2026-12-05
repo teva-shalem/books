@@ -7,7 +7,6 @@ import Buefy from 'buefy'
 import VueKatex from 'vue-katex'
 
 import {handleScroll} from './handlers/scroll'
-import {handleZoom} from './handlers/zoom'
 
 const enhanceApp: EnhanceApp = ({
   Vue,
@@ -23,7 +22,6 @@ const enhanceApp: EnhanceApp = ({
   if (isServer || typeof window === 'undefined') return
 
   handleScroll(router)
-  handleZoom(router)
 }
 
 export default enhanceApp

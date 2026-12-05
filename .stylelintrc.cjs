@@ -8,6 +8,10 @@ module.exports = {
     {
       files       : ['**/*.vue'],
       customSyntax: 'postcss-html',
+      rules       : {
+        'selector-pseudo-class-no-unknown': [true,
+          {ignorePseudoClasses: ['deep', 'global']}],
+      },
     },
   ],
   // see https://github.com/stylelint/stylelint/blob/15.11.0/docs/user-guide/rules.md

@@ -9,6 +9,7 @@ import Go from '../components/inline/Go.vue'
 import ButtonPrint from '../components/layout/ButtonPrint.vue'
 import Navbar from '../components/layout/Navbar.vue'
 import ScrollToTop from '../components/layout/ScrollToTop.vue'
+import ImageZoom from '../components/layout/ImageZoom.vue'
 
 // see https://floating-vue.starpad.dev/legacy/v2/
 export interface VPopoverProps {
@@ -47,6 +48,7 @@ declare module 'vue' {
     'ButtonPrint': typeof ButtonPrint
     'Navbar': typeof Navbar
     'ScrollToTop': typeof ScrollToTop
+    'ImageZoom': typeof ImageZoom
   }
 
   export interface GlobalDirectives {
