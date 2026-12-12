@@ -95,7 +95,7 @@
       "sphere"               : "6",
       "hebrew-letter"        : null,
       "numerical-value"      : "1 \\impliedby 10",
-      "mathematical-equation": "\\text{ѣי} + \\text{ו} = \\text{ה}",
+      "mathematical-equation": "\\text{י} + \\text{ו} = \\text{ה}",
       "geometrical-value"    : ["\\text{גלגל} \\gets \\text{תלי} \\gets \\text{לב}", "rosetta-stone/ndd/6.svg", "מעגל, חלוקה גלית, וקו מלמעלה למטה"],
       "quality-constructs"   : "\\text{מעשה} \\times \\text{ראייה} \\times \\text{שמיעה}",
       "space"                : "תחת",
