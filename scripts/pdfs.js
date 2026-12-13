@@ -8,7 +8,6 @@ const PORT = 5050
 const PAGE_TIMEOUT_MS = 60000
 
 export const BOOK_ORDER = [
-  // 'intro',
   'derech-hapeima',
   'sipur-hayahhid',
   'sod-haiibur',
