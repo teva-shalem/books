@@ -8,11 +8,20 @@ export default {
 
   methods: {
     openPdf() {
-      if (this.$page.path === '/') {
-        window.location.href = this.$withBase('/pdfs/tevadynamica.pdf')
-      } else {
-        window.location.href = this.$withBase(`/pdfs${this.$page.path.replace(/\/$/, '')}.pdf`)
-      }
+      const {location, gtag} = window
+      const {href} = location
+      const pdfPath = this.$page.path === '/'
+        ? '/pdfs/tevadynamica.pdf'
+        : `/pdfs${this.$page.path.replace(/\/$/, '')}.pdf`
+      const url = new URL(this.$withBase(pdfPath), href)
+
+      gtag?.('event', 'file_download', {
+        ['file_extension']: 'pdf',
+        ['file_name']     : url.pathname,
+        ['link_url']      : url.href,
+      })
+
+      location.assign(url.href)
     },
   },
 }

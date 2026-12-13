@@ -1,6 +1,21 @@
 import type {HeadTags} from '@vuepress/types'
 import {siteThemeColor} from './attrs'
 
+const analytics: HeadTags = [
+  ['script', {}, `
+    (function () {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtm.js?id=G-62G19LG16Y';
+      document.head.append(tag);
+    })();
+  `],
+]
+
 export const head: HeadTags = [
   ['style', {}, `:root {
     --color-theme: ${siteThemeColor};
@@ -20,4 +35,6 @@ export const head: HeadTags = [
   ['link', {rel: 'icon', href: '/images/favicon.ico', sizes: '48x48'}],
   ['link', {rel: 'icon', href: '/images/pwa/icon-192x192.png', sizes: '192x192', type: 'image/png'}],
   ['link', {rel: 'icon', href: '/images/pwa/icon-512x512.png', sizes: '512x512', type: 'image/png'}],
+
+  ...analytics,
 ]

@@ -34,6 +34,10 @@ export const configureWebpack = (config: Configuration, isServer: boolean) => {
 }
 
 export const chainWebpack = (config: Config, isServer: boolean) => {
+  // VuePress 1's PWA plugin still checks the legacy analytics flag on registration errors.
+  // eslint-disable-next-line @typescript-eslint/no-unsafe-return
+  config.plugin('injections').tap(([definitions]) => [{...definitions, GA_ID: false}])
+
   if (!isServer && process.env.NODE_ENV === 'production') {
     config.plugin('limit-client-chunks')
       .use(webpack.optimize.LimitChunkCountPlugin, [{maxChunks: 1}])
