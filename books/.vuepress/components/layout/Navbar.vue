@@ -1,10 +1,12 @@
 <template>
-  <nav class="navbar" role="navigation" aria-label="main navigation">
+  <nav class="navbar" aria-label="ניווט באתר">
     <div class="navbar-brand">
       <a class="navbar-item" href="https://tevashalem.com/">
         <Pic path="david-symbol-transparent.png" alt="דלת אפס נקודה" no-zoom />טבע שלם
       </a>
-      <Go to="/" class="navbar-link is-arrowless">ספרים</Go>
+      <Go to="https://tevashalem.com/synthesis" class="navbar-link is-arrowless">מפה</Go>
+      <Go to="/" class="navbar-link is-arrowless is-active">דרך</Go>
+      <Go to="https://tevashalem.com/autobiography" class="navbar-link is-arrowless">מסע</Go>
     </div>
 
     <div v-if="showPrintButton" class="navbar-left">
@@ -45,6 +47,10 @@ export default {
   &:hover, &:focus {
     background-color: initial;
     color: white;
+  }
+
+  &.is-active {
+    background-color: cadetblue;
   }
 }
 
