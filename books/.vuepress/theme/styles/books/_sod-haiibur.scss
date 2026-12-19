@@ -8,5 +8,6 @@ pre {
     --font-scaling-factor: 1.45;
 
     font-size: string.unquote("calc((100vw / var(--longest-line)) * var(--font-scaling-factor))");
+    font-weight: bold;
   }
 }
