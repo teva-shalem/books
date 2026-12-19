@@ -4,9 +4,9 @@
       <a class="navbar-item" href="https://tevashalem.com/">
         <Pic path="david-symbol-transparent.png" alt="דלת אפס נקודה" no-zoom />טבע שלם
       </a>
-      <Go to="https://tevashalem.com/synthesis" class="navbar-link is-arrowless">מפה</Go>
-      <Go to="/" class="navbar-link is-arrowless is-active">דרך</Go>
       <Go to="https://tevashalem.com/autobiography" class="navbar-link is-arrowless">מסע</Go>
+      <Go to="/" class="navbar-link is-arrowless is-active">דרך</Go>
+      <Go to="https://tevashalem.com/synthesis" class="navbar-link is-arrowless">מפה</Go>
     </div>
 
     <div v-if="showPrintButton" class="navbar-left">
