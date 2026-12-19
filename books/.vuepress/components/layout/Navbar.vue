@@ -40,6 +40,8 @@ export default {
 }
 
 .navbar-item, .navbar-link {
+  display: flex;
+  align-items: center;
   font-size: 1.25rem;
   text-decoration: none;
   color: white;
@@ -49,7 +51,8 @@ export default {
     color: white;
   }
 
-  &.is-active {
+  &.is-active,
+  &.is-active:not(:focus, :hover) {
     background-color: cadetblue;
   }
 }
